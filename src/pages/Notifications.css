@@ -1,0 +1,15 @@
+.notifications {
+  background: #f9f9f9;
+  padding: 20px;
+}
+
+.notifications h1 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

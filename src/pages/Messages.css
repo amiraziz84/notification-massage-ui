@@ -1,0 +1,9 @@
+.messages {
+  background: #f9f9f9;
+  padding: 20px;
+}
+
+.messages h1 {
+  color: #333;
+  margin-bottom: 15px;
+}
